@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Makiety ekwipunku Interregnum</title>
+<meta name="claude:search" content="Galeria makiet okien ekwipunku do gry: siedem par do wyboru (tarcza, zwłoki, ćwiartowanie, dar, juki, zdjęty plecak, list), wybrany handel A z przełącznikiem You, Lydia, Frost, skrzynie, zwłoki, towarzysz, dar, kieszonkowiec, juki, ziemia, kuźnia i list, ustalone decyzje gracza i odrzucona opcja B.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --parch-hi:#ece0c4; --parch:#dbc9a4; --parch-mid:#c4ae84; --ink:#261a12; --ink-faded:#5c4632; --rubric:#8a2018; --oak:#362416; }
+  * { box-sizing: border-box; }
+  body { margin:0; background: radial-gradient(ellipse at 50% 20%, var(--parch-hi), var(--parch) 70%); color:var(--ink);
+         font-family: "EB Garamond", Garamond, Georgia, serif; font-size:19px; line-height:1.55; }
+  main { max-width:1500px; margin:0 auto; padding:28px 18px 60px; }
+  h1 { font-family: Cinzel, "Trajan Pro", Georgia, serif; font-weight:600; font-size:clamp(28px, 4vw, 46px); margin:0 0 6px; letter-spacing:.04em; }
+  h1::first-letter { color:var(--rubric); }
+  .lead { font-style:italic; color:var(--ink-faded); margin:0 0 18px; }
+  h2 { font-family: Cinzel, Georgia, serif; font-weight:600; font-size:clamp(22px, 3vw, 32px); margin:46px 0 10px; color:var(--rubric); letter-spacing:.03em; }
+  h3 { font-family: Cinzel, Georgia, serif; font-weight:600; font-size:clamp(19px, 2.3vw, 24px); margin:0 0 6px; }
+  nav.toc { margin:0 0 20px; font-size:17px; }
+  nav.toc a { color:var(--rubric); margin-right:14px; white-space:nowrap; }
+  section.screen, .board { background:rgba(236,224,196,.65); border:1px solid var(--parch-mid); border-radius:6px; padding:18px; margin:0 0 26px; box-shadow:0 2px 10px rgba(74,48,26,.12); }
+  a.shot { display:block; }
+  a.shot img { display:block; width:100%; height:auto; border:6px solid var(--oak); border-radius:3px; }
+  .hint { font-size:16px; font-style:italic; color:var(--ink-faded); margin:6px 0 12px; }
+  p { margin:8px 0; }
+  .label { font-variant:small-caps; letter-spacing:.06em; color:var(--ink-faded); font-weight:600; }
+  .pair { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:10px; }
+  .pair > div { background:rgba(219,201,164,.35); border-radius:4px; padding:10px 12px; }
+  .pair h4 { font-family: Cinzel, Georgia, serif; font-weight:600; font-size:18px; margin:0 0 4px; color:var(--rubric); }
+  .ask { font-family: Cinzel, Georgia, serif; font-weight:600; font-size:20px; color:var(--rubric); margin:12px 0 0; }
+  .more { font-size:16px; margin:8px 0 0; }
+  .more a { color:var(--rubric); margin-right:12px; }
+  @media (max-width:820px) { .pair { grid-template-columns:1fr; } body { font-size:18px; } main { padding:18px 10px 40px; } section.screen, .board { padding:12px; } a.shot img { border-width:4px; } }
+  ul.done li, ol.q li { margin:8px 0; }
+  .note { border-left:4px solid var(--rubric); padding:8px 14px; background:rgba(219,201,164,.5); margin:0 0 14px; }
+  .open { font-size:16px; color:var(--ink-faded); font-style:italic; }
+  .rejected { opacity:.85; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  @media (max-width:820px) { .grid2 { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Makiety ekwipunku Interregnum</h1>
+<p class="lead">Wszystkie ekrany, w których przenosisz rzeczy: handel, skrzynie, zwłoki, towarzysz, dar, kieszonkowiec, juki konia, ziemia, kuźnia i list. Obrazy są w 1080p, napisy w grze po angielsku. Kliknij obraz, żeby otworzyć go w pełnym rozmiarze.</p>
+
+<p class="note"><b>Myszka działa wszędzie:</b> każdy przycisk można kliknąć, litera na nim to skrót klawisza; prawy klik na rzeczy otwiera jej akcje. Na dole każdego ekranu jest pasek jak w Inventory: po lewej mysz (przeciągnij, dwuklik, prawy klik), po prawej klawisze i Esc.</p>
+
+<nav class="toc">
+  <a href="#wybor">Do wyboru: dwie wersje</a>
+  <a href="#handel">Handel A</a>
+  <a href="#ekrany">Pozostałe ekrany</a>
+  <a href="#ustalone">Ustalone</a>
+  <a href="#odrzucone">Odrzucone: opcja B</a>
+</nav>
+
+<!-- ============================================================ DO WYBORU -->
+<h2 id="wybor">Do wyboru: dwie wersje</h2>
+<p class="hint">Siedem miejsc, gdzie są dwa pomysły. Na każdej planszy po lewej wersja 1, po prawej wersja 2, te same rzeczy i te same liczby. Wystarczy odpowiedź "1" albo "2" przy każdym temacie.</p>
+
+<section class="board">
+  <h3>1. Tarcza: gdzie wisi na plecaku?</h3>
+  <a class="shot" href="porownania/tarcza/tarcza-1-vs-2-1080.jpg"><img src="porownania/tarcza/tarcza-1-vs-2-1080.jpg" alt="Tarcza: wersja 1 pod plecakiem, wersja 2 na wierzchu" loading="lazy"></a>
+  <div class="pair">
+    <div><h4>Wersja 1: pod plecakiem</h4><p>Tarcza wisi w rzędzie pod plecakiem, obok posłania. Reszta ekranu się nie zmienia, jest luźno.</p></div>
+    <div><h4>Wersja 2: osobne pole na wierzchu</h4><p>Nad plecakiem jest osobne pole tylko na tarczę, wyraźniej ją widać. Za to ekran jest ciaśniejszy: niższe rzędy, mniej miejsca przy pasie.</p></div>
+  </div>
+  <p class="more">Osobno: <a href="porownania/tarcza/tarcza-1-1080.jpg">wersja 1</a><a href="porownania/tarcza/tarcza-2-1080.jpg">wersja 2</a></p>
+  <p class="ask">Wersja 1 czy 2?</p>
+</section>
+
+<section class="board">
+  <h3>2. Zwłoki: jak pokazać, co ma na sobie?</h3>
+  <a class="shot" href="porownania/zwloki/zwloki-1-vs-2-1080.jpg"><img src="porownania/zwloki/zwloki-1-vs-2-1080.jpg" alt="Zwłoki: wersja 1 osobne miejsca, wersja 2 jedna kratka" loading="lazy"></a>
+  <div class="pair">
+    <div><h4>Wersja 1: ubranie w osobnych miejscach</h4><p>Na górze rząd miejsc Head, Body, Hands, Feet, Weapon, tak jak ubranie na nim leży. Pod spodem osobna kratka z tym, co niósł. Od razu widać, co ma na sobie, ale zajmuje więcej miejsca.</p></div>
+    <div><h4>Wersja 2: wszystko w jednej kratce</h4><p>Jedna kratka jak w skrzyni. Założone rzeczy mają mały znaczek "worn". Prościej i mniej miejsca, ale trzeba czytać znaczki.</p></div>
+  </div>
+  <p class="more">Osobno: <a href="porownania/zwloki/zwloki-1-1080.jpg">wersja 1</a><a href="porownania/zwloki/zwloki-2-1080.jpg">wersja 2</a></p>
+  <p class="ask">Wybrałeś: wersja 1 (z podziałem).</p>
+</section>
+
+<section class="board">
+  <h3>3. Ćwiartowanie zwierzęcia</h3>
+  <a class="shot" href="porownania/zwloki/cwiartowanie-1-vs-2-1080.jpg"><img src="porownania/zwloki/cwiartowanie-1-vs-2-1080.jpg" alt="Ćwiartowanie: wersja 1 w oknie, wersja 2 animacja i potem okno" loading="lazy"></a>
+  <div class="pair">
+    <div><h4>Wersja 1: w oknie</h4><p>Wciskasz [B] Butcher i okno zostaje otwarte. Pasek postępu idzie, kawałki pojawiają się w kratce w trakcie, skórę i mięso bierzesz od razu. Możesz przerwać. Świata nie widać, póki okno jest otwarte.</p></div>
+    <div><h4>Wersja 2: najpierw animacja, potem okno</h4><p>Okno się zamyka, postać klęczy przy wilku, w rogu mała tabliczka z czasem. Widzisz okolicę, więc nic Cię nie zaskoczy. Po animacji otwiera się okno z gotowymi łupami.</p></div>
+  </div>
+  <p class="more">Osobno: <a href="porownania/zwloki/cwiartowanie-1-1080.jpg">wersja 1</a><a href="porownania/zwloki/cwiartowanie-2-1080.jpg">wersja 2</a><a href="porownania/zwloki/cwiartowanie-2-kadr1-1080.jpg">wersja 2, kadr 1 (scena)</a><a href="porownania/zwloki/cwiartowanie-2-kadr2-1080.jpg">wersja 2, kadr 2 (okno)</a></p>
+  <p class="hint">Kadr sceny to złożenie z prawdziwego zrzutu z gry i renderu wilka, nie zrzut animacji.</p>
+  <p class="ask">Wybrałeś: wersja 2 (najpierw animacja).</p>
+</section>
+
+<section class="board">
+  <h3>4. Dar: co z rzeczami, których osoba nie przyjmie?</h3>
+  <a class="shot" href="porownania/dar-juki/dar-1-vs-2-1080.jpg"><img src="porownania/dar-juki/dar-1-vs-2-1080.jpg" alt="Dar: wersja 1 przygaszone, wersja 2 ukryte" loading="lazy"></a>
+  <div class="pair">
+    <div><h4>Wersja 1: przygaszone</h4><p>Widzisz cały swój ekwipunek. Rzeczy, których Ysolda nie weźmie, są blade. Jasne zostają tylko kieł mamuta i książka.</p></div>
+    <div><h4>Wersja 2: ukryte</h4><p>W kratkach widać tylko te 2 rzeczy, które przyjmie, reszta pól wygląda na pustą. Przycisk [A] Show all pokazuje resztę.</p></div>
+  </div>
+  <p class="more">Osobno: <a href="porownania/dar-juki/dar-1-1080.jpg">wersja 1</a><a href="porownania/dar-juki/dar-2-1080.jpg">wersja 2</a></p>
+  <p class="ask">Wersja 1 czy 2?</p>
+</section>
+
+<section class="board">
+  <h3>5. Juki konia: dwie sakwy naraz czy jedna?</h3>
+  <a class="shot" href="porownania/dar-juki/juki-1-vs-2-1080.jpg"><img src="porownania/dar-juki/juki-1-vs-2-1080.jpg" alt="Juki: wersja 1 obie sakwy, wersja 2 jedna sakwa z zakładkami" loading="lazy"></a>
+  <div class="pair">
+    <div><h4>Wersja 1: obie sakwy obok siebie</h4><p>Lewą i prawą sakwę widać naraz. Wszystko na jednym ekranie, ale ikony są małe.</p></div>
+    <div><h4>Wersja 2: jedna sakwa, zakładki</h4><p>Zakładki Left bag i Right bag (klawisze Z i X). Kratki są większe i czytelniejsze, ale drugiej sakwy nie widać w tym samym czasie.</p></div>
+  </div>
+  <p class="more">Osobno: <a href="porownania/dar-juki/juki-1-1080.jpg">wersja 1</a><a href="porownania/dar-juki/juki-2-1080.jpg">wersja 2</a></p>
+  <p class="ask">Wersja 1 czy 2?</p>
+</section>
+
+<section class="board">
+  <h3>6. Zdjęty plecak: gdzie go pokazać?</h3>
+  <a class="shot" href="porownania/plecak-list/plecak-1-vs-2-1080.jpg"><img src="porownania/plecak-list/plecak-1-vs-2-1080.jpg" alt="Zdjęty plecak: wersja 1 po prawej, wersja 2 po lewej" loading="lazy"></a>
+  <div class="pair">
+    <div><h4>Wersja 1: po prawej jako osobna torba</h4><p>Po lewej puste miejsce "No pack on your back". Po prawej rzeczy z ziemi, a pod nimi Twój plecak.</p></div>
+    <div><h4>Wersja 2: zostaje po lewej</h4><p>Plecak zostaje w swoim stałym miejscu, przygaszony, z czerwonym napisem "On the ground". Po prawej są tylko rzeczy z ziemi.</p></div>
+  </div>
+  <p class="more">Osobno: <a href="porownania/plecak-list/plecak-1-1080.jpg">wersja 1</a><a href="porownania/plecak-list/plecak-2-1080.jpg">wersja 2</a></p>
+  <p class="ask">Wersja 1 czy 2?</p>
+</section>
+
+<section class="board">
+  <h3>7. List: obok rzeczy czy na cały ekran?</h3>
+  <a class="shot" href="porownania/plecak-list/list-1-vs-2-1080.jpg"><img src="porownania/plecak-list/list-1-vs-2-1080.jpg" alt="List: wersja 1 obok ekwipunku, wersja 2 pełny ekran" loading="lazy"></a>
+  <div class="pair">
+    <div><h4>Wersja 1: obok ekwipunku</h4><p>Kartka po prawej, Twoje rzeczy widać po lewej. Obok kartki przyciski Put away, Drop, Burn, Journal.</p></div>
+    <div><h4>Wersja 2: sama kartka</h4><p>Duży list na środku, większe litery, nic więcej. Na dole cztery duże przyciski: [E] Put away, [J] Note in journal, [B] Burn, [Esc] Back.</p></div>
+  </div>
+  <p class="more">Osobno: <a href="porownania/plecak-list/list-1-1080.jpg">wersja 1</a><a href="porownania/plecak-list/list-2-1080.jpg">wersja 2</a></p>
+  <p class="ask">Wersja 1 czy 2?</p>
+</section>
+
+<!-- ============================================================ HANDEL A -->
+<h2 id="handel">Handel A (wybrany)</h2>
+<p class="hint">Lewa połowa z handlu A jest wzorem na wszystkich ekranach. Nad nią przełącznik You / Lydia / Frost: kupujesz i sprzedajesz ze swoich rzeczy, z toreb Lydii i z juków Frost. Tab przełącza.</p>
+<div class="board">
+  <a class="shot" href="handel-A-przelacznik-1080.jpg"><img src="handel-A-przelacznik-1080.jpg" alt="Plansza: przełącznik You, Lydia, Frost w handlu A" loading="lazy"></a>
+  <p><span class="label">Plansza przełącznika:</span> trzy stany obok siebie. Sakiewka (309 monet) jest jedna, w nagłówku, wspólna dla wszystkich trzech. Udźwig Lydii i konia liczy się na bieżąco, ceny są takie same jak zwykle.</p>
+</div>
+
+<section class="screen">
+  <h3>Handel A, strona You (wzór dla wszystkich ekranów)</h3>
+  <a class="shot" href="handel/trade-A-1080.jpg"><img src="handel/trade-A-1080.jpg" alt="Handel A, strona You" loading="lazy"></a>
+  <p><span class="label">Co widać:</span> u Belethora kupujesz 2 chleby i latarnię na hak L1, sprzedajesz żelazny sztylet. Płacisz 0 4 3, w sakiewce zostaje 266. Pod każdą rzeczą kupca pełna cena w trzech monetach. Na dole karta Steel Helmet z przyciskami [E] Buy i [V] Try on.</p>
+  <p><span class="label">Jak używać:</span> przeciągnij rzecz albo kliknij przycisk. E kupuje lub sprzedaje, V przymierza, Ctrl jedna sztuka, Shift połowa, M max, Space zatwierdza, U cofa.</p>
+</section>
+
+<section class="screen">
+  <h3>Handel A, strona Lydia</h3>
+  <a class="shot" href="handel/trade-A-lydia-1080.jpg"><img src="handel/trade-A-lydia-1080.jpg" alt="Handel A, strona Lydii" loading="lazy"></a>
+  <p><span class="label">Co widać:</span> torby Lydii (40 pól, 24 zajęte), to, co ma na sobie, i ile jeszcze uniesie. Steel Helmet kupujesz prosto do jej torby, jej Iron Helmet sprzedajesz z głowy. [Q] Equip on her zakłada jej nowy hełm.</p>
+</section>
+
+<section class="screen">
+  <h3>Handel A, strona Frost (juki)</h3>
+  <a class="shot" href="handel/trade-A-juki-1080.jpg"><img src="handel/trade-A-juki-1080.jpg" alt="Handel A, juki Frost" loading="lazy"></a>
+  <p><span class="label">Co widać:</span> lewa i prawa sakwa, hak przy siodle i rzeczy za siodłem. Sprzedajesz 3 z 6 sztabek prosto z juków, 2 chleby idą do juków.</p>
+</section>
+
+<section class="screen">
+  <h3>Handel A, Frost za daleko</h3>
+  <a class="shot" href="handel/trade-A-daleko-1080.jpg"><img src="handel/trade-A-daleko-1080.jpg" alt="Handel A, Frost za daleko" loading="lazy"></a>
+  <p><span class="label">Co widać:</span> klacz jest 140 m dalej. Zakładka Frost jest przygaszona z napisem "too far · 140 m", dymek mówi, że juki otworzą się, gdy będzie bliżej niż 100 m. Przycisk [H] Whistle her closer przywołuje ją gwizdem.</p>
+</section>
+
+<section class="screen">
+  <h3>Handel A, przymierzanie hełmu</h3>
+  <a class="shot" href="handel/trade-A-przymiarka-1080.jpg"><img src="handel/trade-A-przymiarka-1080.jpg" alt="Handel A, przymiarka" loading="lazy"></a>
+  <p><span class="label">Co widać:</span> [V] zakłada hełm na próbę. W karcie mały podgląd postaci, Armor rośnie z 46 na 63, hełm dalej należy do kupca. [E] Buy kupuje, [V] Give back oddaje.</p>
+</section>
+
+<!-- ============================================================ POZOSTALE -->
+<h2 id="ekrany">Pozostałe ekrany</h2>
+
+<section class="screen">
+  <h3>Skrzynia niczyja</h3>
+  <a class="shot" href="skrzynia-zwloki/chest-1080.jpg"><img src="skrzynia-zwloki/chest-1080.jpg" alt="Skrzynia" loading="lazy"></a>
+  <p><span class="label">Co widać:</span> chleb x4 ze skrzyni dołączy do Twoich 2 bochenków (złota ramka "+1"). Otwarte menu prawego kliku na chlebie. [R] Take all bierze tylko to, co się zmieści: "3 things did not fit: they stay in the chest." Frost jest 140 m dalej, więc jej zakładka jest przygaszona.</p>
+</section>
+<section class="screen">
+  <h3>Skrzynia cudza (Hulda)</h3>
+  <a class="shot" href="skrzynia-zwloki/chest-owned-1080.jpg"><img src="skrzynia-zwloki/chest-owned-1080.jpg" alt="Skrzynia cudza" loading="lazy"></a>
+  <p><span class="label">Co widać:</span> pieczęć właścicielki, czerwone kółka na cudzych rzeczach, szansa, że Cię zobaczą (64%). Take all jest tu na razie wyłączone. Frost stoi w stajni, 300 m.</p>
+</section>
+<section class="screen">
+  <h3>Zwłoki bandyty</h3>
+  <a class="shot" href="skrzynia-zwloki/body-1080.jpg"><img src="skrzynia-zwloki/body-1080.jpg" alt="Zwłoki bandyty" loading="lazy"></a>
+  <p><span class="label">Co widać:</span> sakiewkę bierzesz częściowo: suwak na 20 z 42, przycisk [E] Take 20. [T] Take worn zdejmuje ubranie, [R] Take all bierze tylko to, co się zmieści ("2 things did not fit: they stay on the body.").</p>
+</section>
+<section class="screen">
+  <h3>Zwłoki wilka</h3>
+  <a class="shot" href="skrzynia-zwloki/body-animal-1080.jpg"><img src="skrzynia-zwloki/body-animal-1080.jpg" alt="Zwłoki wilka" loading="lazy"></a>
+  <p><span class="label">Co widać:</span> nóż z haka L2, około 25 minut cięcia, co z niego będzie. [B] Butcher zaczyna, [G] ciągnie truchło. Jak dokładnie ma wyglądać ćwiartowanie, wybierasz wyżej (temat 3).</p>
+</section>
+<section class="screen">
+  <h3>Towarzysz (Lydia)</h3>
+  <a class="shot" href="towarzysz-dar-kradziez/companion-1080.jpg"><img src="towarzysz-dar-kradziez/companion-1080.jpg" alt="Towarzysz" loading="lazy"></a>
+  <p><span class="label">Co widać:</span> torby Lydii po prawej (40 pól, 24 zajęte). [E] Give to her albo Take back, [Q] Equip on her od razu ją ubiera (armor 79 na 96).</p>
+</section>
+<section class="screen">
+  <h3>Dar (Ysolda)</h3>
+  <a class="shot" href="towarzysz-dar-kradziez/gift-1080.jpg"><img src="towarzysz-dar-kradziez/gift-1080.jpg" alt="Dar" loading="lazy"></a>
+  <p><span class="label">Co widać:</span> świeci tylko kieł mamuta, reszta przygaszona. Wartość daru, zmiana przyjaźni i jej odpowiedź. [Space] Give daje, [E] Take back cofa. Czy reszta ma być przygaszona czy ukryta, wybierasz wyżej (temat 4).</p>
+</section>
+<section class="screen">
+  <h3>Kieszonkowiec (Nazeem)</h3>
+  <a class="shot" href="towarzysz-dar-kradziez/pickpocket-1080.jpg"><img src="towarzysz-dar-kradziez/pickpocket-1080.jpg" alt="Kieszonkowiec" loading="lazy"></a>
+  <p><span class="label">Co widać:</span> szansa pokazuje się dopiero po najechaniu na rzecz: dymek nad granatem "41%", reszta bez procentów. [E] Steal one kradnie.</p>
+</section>
+<section class="screen">
+  <h3>Juki konia (Frost)</h3>
+  <a class="shot" href="juki-ziemia-rzemioslo/horse-1080.jpg"><img src="juki-ziemia-rzemioslo/horse-1080.jpg" alt="Juki konia" loading="lazy"></a>
+  <p><span class="label">Co widać:</span> dwie sakwy, hak przy siodle i miejsce za siodłem. Jedna sztabka idzie do plecaka, złota ramka pokazuje, gdzie wyląduje. Juki działają, gdy klacz jest do 100 m.</p>
+</section>
+<section class="screen">
+  <h3>Rzeczy na ziemi</h3>
+  <a class="shot" href="juki-ziemia-rzemioslo/ground-1080.jpg"><img src="juki-ziemia-rzemioslo/ground-1080.jpg" alt="Ziemia" loading="lazy"></a>
+  <p><span class="label">Co widać:</span> plecak zdjęty i odłożony obok, rzeczy z ziemi po prawej. [E] Pick up, [R] Pick up all (tylko co się zmieści), [P] zakłada plecak z powrotem. Gdzie pokazać zdjęty plecak, wybierasz wyżej (temat 6).</p>
+</section>
+<section class="screen">
+  <h3>Kuźnia: osełka</h3>
+  <a class="shot" href="juki-ziemia-rzemioslo/smithing-1080.jpg"><img src="juki-ziemia-rzemioslo/smithing-1080.jpg" alt="Osełka" loading="lazy"></a>
+  <p><span class="label">Co widać:</span> łuk i stalowy miecz z juków Frost możesz naostrzyć od razu ("5 of 5: on you or on Frost"). [E] Temper, [R] Temper all, [C] zmienia stanowisko.</p>
+</section>
+<section class="screen">
+  <h3>Czytanie listu</h3>
+  <a class="shot" href="juki-ziemia-rzemioslo/read-papers-1080.jpg"><img src="juki-ziemia-rzemioslo/read-papers-1080.jpg" alt="List" loading="lazy"></a>
+  <p><span class="label">Co widać:</span> kartka na prawej połowie, Twoje rzeczy po lewej. [E] Put away, [Q] Drop, [B] Burn (przy ogniu), [J] Journal. Czy list ma być tak, czy na cały ekran, wybierasz wyżej (temat 7).</p>
+</section>
+
+<!-- ============================================================ USTALONE -->
+<h2 id="ustalone">Ustalone</h2>
+<p class="hint">Twoje decyzje z 10.12, już wprowadzone na wszystkich ekranach.</p>
+<ul class="done">
+  <li><b>Handel A.</b> Lewa połowa z handlu A jest wzorem wszędzie, nad nią przełącznik You / Lydia / Frost.</li>
+  <li><b>Zasięg 100 m.</b> Towarzysz i koń są dostępni do 100 m. Dopiero dalej zakładka gaśnie, np. "Frost is too far (140 m)".</li>
+  <li><b>Myszka wszędzie.</b> Każda akcja to przycisk z opisem i literką klawisza, np. "[V] Try on", "[E] Buy". Przeciąganie, dwuklik i prawy klik (menu akcji rzeczy) działają na każdym ekranie.</li>
+  <li><b>Pasek klawiszy na dole</b> każdego ekranu, jak w Inventory.</li>
+  <li><b>Jeden klawisz, jedna akcja.</b> E przenosi rzecz na drugą stronę (Buy, Sell, Take, Put, Give, Steal, Pick up, Temper, Put away). R to "wszystko". Ctrl jedna sztuka, Shift połowa, M max.</li>
+  <li><b>Ceny u kupca</b> pod ikoną zawsze pełne, w trzech monetach.</li>
+  <li><b>Take all</b> bierze tylko to, co się zmieści. Reszta zostaje z komunikatem, np. "3 things did not fit: they stay in the chest."</li>
+  <li><b>Sakiewka ze zwłok</b> może być brana częściowo, suwakiem.</li>
+  <li><b>Paski plecaka:</b> mogą na nich wisieć miecz, kilof i podobne rzeczy.</li>
+  <li><b>Kieszonkowiec:</b> procent szansy dopiero po najechaniu na rzecz.</li>
+  <li><b>Stopnie obciążenia:</b> Light, Normal, Loaded, Heavy, Overloaded.</li>
+  <li><b>Kuźnia:</b> rzeczy z juków bierzesz od razu, gdy koń jest do 100 m.</li>
+  <li><b>Chleb waży wszędzie 0.5 kg</b>, dane na wszystkich ekranach się sumują.</li>
+</ul>
+<p class="open">Jeszcze otwarte poza siedmioma tematami wyżej: Take all przy cudzej skrzyni (na razie wyłączone), medaliony z inicjałami czy portrety, dymek "too far" tylko w handlu czy wszędzie, czy Lydia sama dobiera sprzęt. Q znaczy też Drop przy liście, a B także Burn.</p>
+
+<!-- ============================================================ ODRZUCONE -->
+<h2 id="odrzucone">Odrzucone: opcja B</h2>
+<p class="hint">Zostawione dla porządku. B miała zamiast listy WORN postać we wnęce i mniejsze kratki, bez przełącznika You / Lydia / Frost. Wybrałeś A.</p>
+<div class="rejected">
+<section class="screen">
+  <h3>Plansza A obok B</h3>
+  <a class="shot" href="handel-A-vs-B-1080.jpg"><img src="handel-A-vs-B-1080.jpg" alt="Handel, opcja A i opcja B obok siebie" loading="lazy"></a>
+</section>
+<div class="grid2">
+  <section class="screen">
+    <h3>B, przymierzanie hełmu</h3>
+    <a class="shot" href="handel/trade-B-1080.jpg"><img src="handel/trade-B-1080.jpg" alt="Handel B przymiarka" loading="lazy"></a>
+  </section>
+  <section class="screen">
+    <h3>B, zwykły stan</h3>
+    <a class="shot" href="handel/trade-B-zwykly-1080.jpg"><img src="handel/trade-B-zwykly-1080.jpg" alt="Handel B zwykły" loading="lazy"></a>
+  </section>
+</div>
+</div>
+</main>
+</body>
+</html>
