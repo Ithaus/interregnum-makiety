@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Raport: nasz ekwipunek OMI, 11.12</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --parch-hi:#ece0c4; --parch:#dbc9a4; --parch-mid:#c4ae84; --ink:#261a12; --ink-faded:#5c4632; --rubric:#8a2018; --oak:#362416; --ok:#2d5a1e; }
+  * { box-sizing: border-box; }
+  body { margin:0; background: radial-gradient(ellipse at 50% 20%, var(--parch-hi), var(--parch) 70%); color:var(--ink);
+         font-family: "EB Garamond", Garamond, Georgia, serif; font-size:19px; line-height:1.55; }
+  main { max-width:1500px; margin:0 auto; padding:28px 18px 60px; }
+  h1 { font-family: Cinzel, "Trajan Pro", Georgia, serif; font-weight:600; font-size:clamp(28px, 4vw, 44px); margin:0 0 6px; letter-spacing:.04em; }
+  h1::first-letter { color:var(--rubric); }
+  .lead { font-style:italic; color:var(--ink-faded); margin:0 0 18px; }
+  h2 { font-family: Cinzel, Georgia, serif; font-weight:600; font-size:clamp(22px, 3vw, 30px); margin:40px 0 10px; color:var(--rubric); }
+  h3 { font-family: Cinzel, Georgia, serif; font-weight:600; font-size:clamp(18px, 2.2vw, 22px); margin:0 0 6px; }
+  nav.toc a { color:var(--rubric); margin-right:14px; white-space:nowrap; }
+  section.board { background:rgba(236,224,196,.65); border:1px solid var(--parch-mid); border-radius:6px; padding:18px; margin:0 0 22px; box-shadow:0 2px 10px rgba(74,48,26,.12); }
+  a.shot img { display:block; width:100%; height:auto; border:6px solid var(--oak); border-radius:3px; }
+  .note { border-left:4px solid var(--rubric); padding:8px 14px; background:rgba(219,201,164,.5); margin:0 0 14px; }
+  .hint { font-size:16px; font-style:italic; color:var(--ink-faded); }
+  table { border-collapse:collapse; width:100%; font-size:17px; }
+  td, th { border:1px solid var(--parch-mid); padding:6px 10px; text-align:left; vertical-align:top; }
+  th { background:rgba(196,174,132,.4); }
+  .tak { color:var(--ok); font-weight:600; } .nie { color:var(--rubric); font-weight:600; }
+  code { background:rgba(54,36,22,.1); padding:1px 5px; border-radius:3px; font-size:16px; }
+  ol li, ul li { margin:6px 0; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  @media (max-width:820px) { .grid2 { grid-template-columns:1fr; } body { font-size:18px; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Nasz ekwipunek (OMI): raport z 11.12</h1>
+<p class="lead">Co już działa, czego jeszcze brakuje i dlaczego nie podmieniłem jeszcze starego ekwipunku (Grid Inventory) w Twoich profilach. <a href="../">Wróć do makiet</a>.</p>
+
+<p class="note"><b>Najważniejsze w jednym zdaniu:</b> OMI działa w profilu testowym (wersja 0.7.2), ale <b>w Twoich profilach dalej jest stary ekwipunek (Grid Inventory)</b>. Świeże sprawdzenie kodu przed wymianą znalazło rzeczy, które stary ekwipunek umie, a OMI jeszcze nie (czytanie książek i listów, trucizny, ulubione, kowal z ceną). Gdybym wymienił teraz, część rzeczy w grze przestałaby działać, a zadania z listem mogłyby utknąć. Dlatego wymiana jest wstrzymana.</p>
+
+<nav class="toc">
+  <a href="#zrzuty">Zrzuty z gry</a>
+  <a href="#dziala">Co działa</a>
+  <a href="#brakuje">Czego brakuje</a>
+  <a href="#gdzie">Gdzie jest OMI</a>
+  <a href="#klawisze">Klawisze i mysz</a>
+  <a href="#powrot">Powrót do starego ekwipunku</a>
+  <a href="#pytania">Pytania do Ciebie</a>
+</nav>
+
+<h2 id="zrzuty">Zrzuty z gry</h2>
+<p class="hint">Zrobione 11.12 wieczorem w profilu testowym, z samego okna gry (4K, tu zmniejszone do 1080p). Kliknij obraz, żeby otworzyć go większy.</p>
+<section class="board"><h3>Ekwipunek (Inventory)</h3><a class="shot" href="01-inventory-1080.jpg"><img src="01-inventory-1080.jpg" alt="Ekwipunek (Inventory)" loading="lazy"></a><p>Plecak z rzeczami, pasek, kieszenie, PAPERS, w środku miejsca na ciele. Po prawej ostrzeżenia, stan postaci i co ile waży. Na dole karta wybranej rzeczy.</p></section>
+<section class="board"><h3>Postać: Overview</h3><a class="shot" href="02-character-overview-1080.jpg"><img src="02-character-overview-1080.jpg" alt="Postać: Overview" loading="lazy"></a><p>Dzień, pragnienie, głód, zmęczenie, zimno, atrybuty, umiejętności. Nisza po lewej jest jeszcze pusta (żywy podgląd postaci dopiero będzie).</p></section>
+<section class="board"><h3>Postać: Health</h3><a class="shot" href="03-character-health-1080.jpg"><img src="03-character-health-1080.jpg" alt="Postać: Health" loading="lazy"></a><p>Urazy na figurze (tu postać męska; dla kobiety jest figura B z Forge), opatrunki.</p></section>
+<section class="board"><h3>Skrzynia (LOOT)</h3><a class="shot" href="04-skrzynia-1080.jpg"><img src="04-skrzynia-1080.jpg" alt="Skrzynia (LOOT)" loading="lazy"></a><p>Twoje rzeczy po lewej, skrzynia po prawej, w środku MOVE z Take all. Widać błąd: część rzeczy w skrzyni ma pustą kratkę bez ikony.</p></section>
+<section class="board"><h3>Zwłoki (BODY)</h3><a class="shot" href="05-zwloki-1080.jpg"><img src="05-zwloki-1080.jpg" alt="Zwłoki (BODY)" loading="lazy"></a><p>U góry to, co bandyta ma na sobie, pod spodem to, co niósł.</p></section>
+<section class="board"><h3>Handel A: Ty</h3><a class="shot" href="06-handel-ty-1080.jpg"><img src="06-handel-ty-1080.jpg" alt="Handel A: Ty" loading="lazy"></a><p>Zakładki You i towarzysz, lista WORN, DEAL z ceną w 3 monetach. Widać błędy: kupiec podpisany rasą ("Female Old People Race") zamiast imienia, puste kratki bez ikony u kupca, napis "0 things" dotyka ramki DEAL, plecak i pas na liście WORN jako "BODY".</p></section>
+<section class="board"><h3>Handel A: zakładka towarzysza</h3><a class="shot" href="07-handel-towarzysz-1080.jpg"><img src="07-handel-towarzysz-1080.jpg" alt="Handel A: zakładka towarzysza" loading="lazy"></a><p>Po Tab rzeczy i ubranie towarzysza (tu w teście strażnik z Whiterun). Sprzedajesz prosto z jego torby.</p></section>
+
+<h2 id="dziala">Co działa (w profilu testowym)</h2>
+<section class="board"><ul>
+  <li><b>Ekwipunek (I):</b> plecak, torby i kieszenie w kratkach, pasek, paski plecaka po lewej i prawej, posłanie, haki pasa, PAPERS. Jedzenie, picie, zakładanie, upuszczanie (R, Shift+R), szukanie, sortowanie. Rzeczy przytroczone do plecaka widać na postaci.</li>
+  <li><b>Postać (zakładka Character):</b> Overview, Health z urazami z naszego systemu przetrwania (figura męska i kobieca z Forge), Effects.</li>
+  <li><b>Handel A:</b> lista WORN, przymiarka, DEAL, ceny w 3 monetach, przełącznik You / towarzysz / koń, Accept, cofanie.</li>
+  <li><b>Skrzynie i zwłoki:</b> zwłoki z podziałem na to, co mają na sobie, i to, co niosły. Take all bierze tylko to, co się zmieści, i mówi, ile zostało.</li>
+  <li><b>Kieszonkowiec</b> na naszym ekranie, procent po najechaniu, przy 0 % napis "Needs a pickpocket perk". Lekkie XP za kradzież i handel.</li>
+  <li><b>Towarzysz:</b> sam wybiera strój, ale "Make her wear it" wymusza rzecz (kłódka), "Let her choose" zwalnia.</li>
+  <li><b>Juki konia:</b> dwie sakwy obok siebie, do 100 m od konia.</li>
+  <li><b>Myszka wszędzie:</b> przyciski z literą klawisza, pasek klawiszy na dole, prawy klik, przeciąganie, dwuklik.</li>
+  <li><b>Bezpieczeństwo:</b> po każdej akcji OMI liczy sztuki przed i po. Test zimnego startu (3 razy z OMI i 3 bez) bez crasha.</li>
+</ul></section>
+
+<h2 id="brakuje">Czego brakuje przed wymianą (uczciwie)</h2>
+<section class="board">
+<p>Przed wymianą zrobiłem świeże, niezależne sprawdzenie trzech części (K2: podstawowe akcje, K3: przejęcie ekwipunku, K5: handel i skrzynie). Każda ma wynik <span class="nie">BŁĄD</span>, czyli są rzeczy do poprawy przed wymianą. Najważniejsze:</p>
+<ol>
+  <li><b>Książki, listy i księgi zaklęć</b> nie dają się przeczytać z OMI. Napis odsyła do okna gry, którego po wymianie już nie ma. Zadanie typu "Read the note" by utknęło.</li>
+  <li><b>Trucizny</b> nie dają się nałożyć na broń z OMI.</li>
+  <li><b>Ulubione:</b> OMI nie umie dodać rzeczy do ulubionych ani jej z nich zdjąć (klawisze 1-8).</li>
+  <li><b>Za dużo rzeczy:</b> gdy coś się nie mieści, OMI pokazuje tylko czerwony napis. Rzeczy nie spadają pod nogi i nie ma noszenia w rękach, jak w starym ekwipunku. Takiej rzeczy nie da się kliknąć.</li>
+  <li><b>Kowal i zaklinacz:</b> ich skrypty pytają stary ekwipunek o cenę i o rzeczy w plecaku. Bez niego cena liczy się tylko z Mowy, a napis wspomina "Grid Inventory".</li>
+  <li><b>Ćwiartowanie zwierzęcia</b> z naszym oknem nie było jeszcze sprawdzone w grze.</li>
+  <li><b>Tarcza:</b> wybrałeś "pod plecakiem obok posłania", a w grze jest jeszcze osobne pole na wierzchu plecaka. Do poprawy.</li>
+  <li><b>Plecak na plecach:</b> dalej odstaje u góry. Twój sposób (przesunąć i pochylić, żeby leżał na plecach na całej wysokości) nie jest jeszcze zrobiony.</li>
+  <li><b>Klawisz S</b> (sortuj) zdejmuje też rzeczy z pasków plecaka i haków pasa. Ma sortować tylko torby.</li>
+  <li><b>Juki konia:</b> OMI wkłada do sakw rzeczy, które koń dostał z modów, a nie od Ciebie. Można by je wyjąć za darmo. Do poprawy.</li>
+  <li><b>Handel:</b> gdy OMI nie odczyta cen z okna gry, liczy je bez perków (za tanio). Ma wtedy odmówić, a nie zgadywać.</li>
+  <li><b>Wygląd:</b> nie wszystkie ekrany mają zrzuty w 1080p, a na części napisy dotykają ramek (Twoja zasada z 11.12). Na dzisiejszych zrzutach widać też: kupiec podpisany rasą zamiast imienia, puste kratki bez ikony w skrzyni i u kupca.</li>
+  <li><b>Zostaje też:</b> żywy podgląd postaci w Overview, okno ustawień, pad, karty powiadomień. Monety ze zwłok: przyciski 10 / 100 / Half / All i pole na liczbę już są.</li>
+</ol>
+<p>Nic z tego nie gubi rzeczy w Twoich zapisach, bo w Twoich profilach OMI w ogóle nie ma.</p>
+</section>
+
+<h2 id="gdzie">Gdzie jest OMI</h2>
+<section class="board">
+<table>
+  <tr><th>Profil</th><th>Ekwipunek</th></tr>
+  <tr><td>Default, Default-CS, Interregnum-1 / 2 / 3</td><td><span class="tak">stary (Grid Inventory)</span>, bez zmian</td></tr>
+  <tr><td>OurMod-Test-Ekwipunek</td><td>OMI obok starego (tylko podgląd, F6)</td></tr>
+  <tr><td>OurMod-Test-Ekwipunek-Tryb3</td><td>tylko OMI (I otwiera OMI), profil do testów</td></tr>
+</table>
+</section>
+
+<h2 id="klawisze">Klawisze i mysz (w profilu testowym)</h2>
+<section class="board"><div class="grid2">
+<div><h3>Ekwipunek</h3><ul>
+  <li><b>I</b> (albo Tab i Items): otwiera OMI zamiast okna gry, <b>I</b>, <b>Tab</b> albo <b>Esc</b> zamyka</li>
+  <li><b>E</b> albo dwuklik: użyj / załóż / zjedz</li>
+  <li><b>R</b>: upuść 1, <b>Shift+R</b>: upuść cały stos</li>
+  <li><b>S</b>: sortuj, pole szukania na górze</li>
+  <li>przeciągnij rzecz między torbami, prawy klik: lista akcji</li>
+  <li><b>C</b> albo klik w nagłówek <b>Character</b>: zakładka postaci, tam <b>Tab</b> przełącza strony</li>
+</ul></div>
+<div><h3>Handel, skrzynie, zwłoki</h3><ul>
+  <li><b>E</b>: weź / kup / sprzedaj (do DEAL), <b>U</b>: cofnij</li>
+  <li><b>Space</b>: zatwierdź handel</li>
+  <li><b>V</b>: przymierz, <b>Q</b>: załóż</li>
+  <li><b>R</b>: Take all (tylko co się zmieści)</li>
+  <li><b>Tab</b>: przełącz You / towarzysz / koń</li>
+  <li><b>H</b> przy koniu: juki (gdy masz Simplest Horses z tym samym klawiszem, H zostaje dla niego)</li>
+</ul></div>
+</div><p class="hint">Każda akcja ma też przycisk z literą klawisza, który można kliknąć.</p></section>
+
+<h2 id="powrot">Powrót do starego ekwipunku</h2>
+<section class="board">
+<p><b>Dziś nic nie trzeba robić:</b> Twoje profile mają stary ekwipunek i nie były ruszane.</p>
+<p>Gdy wymiana kiedyś wejdzie, będzie jedno polecenie, które przywróci kopie list modów sprzed wymiany. Wpiszę je tutaj i w przekazaniu w dniu wymiany. Wtedy zapis z OMI trzeba przed powrotem przygotować w grze poleceniem konsoli <code>omi unload</code> i zapisać grę (OMI wysypuje rzeczy z juk i swoich miejsc do Twojego ekwipunku).</p>
+</section>
+
+<h2 id="pytania">Pytania do Ciebie</h2>
+<section class="board">
+<p>Na 7 pytań z rana już odpowiedziałeś (dar i skrzynia kupca w naszym oknie, potem zmiana: dar z przychylnością zostaje oknem gry; "Needs a pickpocket perk"; lekkie XP; figura B; żywy podgląd postaci; karty OMS; monety 10 / 100 / Half / All i pole). Nowe pytania:</p>
+<ol>
+  <li><b>Czytanie, trucizny i ulubione:</b> zrobić je w OMI przed wymianą (więcej pracy, ale pełne), czy na początek klawisz <b>G</b> w OMI otwiera na chwilę zwykłe okno ekwipunku gry tylko do tych trzech rzeczy?</li>
+  <li><b>Dar, o który prosi zadanie</b> (konkretna rzecz, np. dla Hearthfire) i <b>dar od kogoś dla Ciebie</b>: nasze okno czy okno gry?</li>
+  <li><b>Shift</b> znaczy dziś raz "połowa stosu", raz "cały stos". Ma być jedno znaczenie wszędzie. Które: <b>połowa</b> (jak na makiecie handlu) czy <b>cały stos</b>?</li>
+  <li><b>Plecak odłożony do skrzyni albo na ziemię:</b> miecz i tarcza przypięte do plecaka jadą razem z nim, czy zostają przy Tobie?</li>
+  <li><b>Simplest Horses</b> ma ten sam klawisz H. Zostawić H dla niego (juki wtedy z jego okna albo z zakładki konia), czy dać jukom inny klawisz (np. J)?</li>
+  <li><b>Kobieca figura B</b> na stronie Health: może zostać, czy chcesz inną?</li>
+</ol>
+</section>
+
+<p class="hint">Stan na 11.12.2026 wieczorem, OMI 0.7.2. Kolejne kroki: poprawki z listy "Czego brakuje", potem wymiana w Twoich profilach z kopią list i jednym poleceniem powrotu.</p>
+</main>
+</body>
+</html>
